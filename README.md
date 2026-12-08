@@ -9,9 +9,9 @@ subscription instead of Codex or bb cloud.
 - Key: `opencode-go` entry in opencode's `auth.json`, falling back to `OPENCODE_GO_API_KEY`
 
 ```sh
-npm install --include=dev
-npm test
-npm run typecheck
+bun install
+bun test
+bun run typecheck
 bb plugin install .
 bb settings ai-services set thread-title opencode-go
 bb settings ai-services set commit-message opencode-go
