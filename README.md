@@ -10,8 +10,8 @@ subscription instead of Codex or bb cloud.
 
 ```sh
 bun install
-bun test
-bun run typecheck
+bun run check             # typecheck, test, build
+bun run check:git-install # install with npm and build, as `bb plugin install git:` does
 bb plugin install .
 bb settings ai-services set thread-title opencode-go
 bb settings ai-services set commit-message opencode-go
